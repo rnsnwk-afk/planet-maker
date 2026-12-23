@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Орбита — генератор планет</title>
+<meta name="claude:search" content="Генератор планет в браузере: живые миры, пустыни, лёд, лава, газовые гиганты и камень. Настраиваются вода, рельеф, облака, льды, кольца, луны, свет и туманность. Планету можно крутить, назвать, сохранить обоями в 4K, снять видео или отправить ссылкой.">
+<meta name="description" content="Объёмные планеты с морями, облаками, кольцами и лунами. Крутите пальцем, меняйте климат, сохраняйте обои.">
+<meta property="og:title" content="Орбита — генератор планет">
+<meta property="og:description" content="Объёмные планеты с морями, облаками, кольцами и лунами. Крутите пальцем, меняйте климат, сохраняйте обои.">
+<meta name="theme-color" content="#05060b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Планета, её можно вращать"></canvas>
+<header class="top"><h1>Орбита</h1>
+<button type="button" class="ib" id="undo" data-icon="undo" aria-label="Прошлая планета" disabled></button>
+<button type="button" class="ib" id="dice" data-icon="dice" aria-label="Случайная планета"></button>
+<button type="button" class="ib" id="full" data-icon="eye" aria-label="Спрятать кнопки"></button></header>
+<p class="name" aria-live="polite"><strong></strong><span></span></p>
+</main>
+<aside class="panel" aria-label="Настройки"></aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>

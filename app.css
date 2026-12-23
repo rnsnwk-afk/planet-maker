@@ -1,0 +1,5 @@
+:root{--bg:#10131c;--ink:#f2f4fb;--soft:#a3abc2;--line:#333a4f;--fill:#1f2434;--bad:#ff8d7d;--r:14px;--font:"Geologica";--brand:700 24px/1 "Geologica";--stage:#05060b;--over:#fff;--accent:#ffd166;--onaccent:#171207;--focus:#ffd166}
+.btn.main{background:var(--accent);color:var(--onaccent)}@media(hover:hover){.btn.main:hover{background:#ffdf92}}
+.name{position:absolute;z-index:2;left:0;right:0;bottom:calc(var(--low,0px) + 16px);display:grid;justify-items:center;gap:4px;padding:0 16px;text-align:center;color:#fff;pointer-events:none;transition:opacity .4s}.name strong{font-weight:700;font-size:clamp(28px,7vw,44px);line-height:1.1;letter-spacing:-.02em}.name span{font-size:15px;line-height:1.3;color:#c9d0e4}.quiet .name{bottom:24px}
+canvas{cursor:grab}canvas:active{cursor:grabbing}
+.toast{background:#f2f4fb;color:#10131c}
